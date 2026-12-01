@@ -1,3 +1,13 @@
+## 2026-12-01 — Bổ sung và Ingest Quyết định 1040/QĐ-BXD (Mẫu hợp đồng xây dựng)
+
+- **Ingest `qd-1040-2026.md` (Phương án A):**
+  - Nguồn chính: `raw/01-phan-loi-quyet-dinh-1040.md` (122 dòng, sha256: `97d89d5df74bbb0a0608cd788e4d478544103785b092b0c01c64d446de2eec69`), kèm danh mục 7 Phụ lục mẫu hợp đồng trong `raw/02-mau-1-...` đến `raw/08-mau-7-...`.
+  - Tóm tắt 3 Điều của Quyết định (hiệu lực 01/07/2026), Hướng dẫn sử dụng/vận dụng (5 mục, kết cấu 4 phần của mỗi mẫu) và bảng dẫn chiếu 7 Phụ lục mẫu hợp đồng.
+- **Liên kết chéo & Quản trị:**
+  - Cập nhật liên kết hai chiều tại `wiki/documents/nd-210-2026.md` (mục 2.6).
+  - Cập nhật `wiki/INDEX.md` (nhóm Đợt 1b — Hợp đồng và chi phí).
+  - Bổ sung 2 câu hỏi kiểm thử Q21, Q22 trong `tests/cau-hoi-kiem-thu.md` (đều đạt chuẩn đối chiếu raw).
+
 ## 2026-11-03 — Hoàn thành nghiệm thu Chặng 3 (28/28 câu Đạt 100%)
 
 - **Nghiệm thu Đạt toàn bộ Chặng 3 (6/6 câu):**

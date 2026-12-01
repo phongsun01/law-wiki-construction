@@ -58,3 +58,12 @@ Một câu trả lời của wiki chỉ "Đạt" khi đủ cả 5 điều kiện
 - Cuối mỗi chặng: chạy các câu của chặng đó và mọi câu của chặng trước nếu văn bản mới ingest có liên quan.
 - Câu không Đạt: ghi vào cột Ghi chú và `wiki/LOG.md`, sửa trang, không sửa lặng lẽ; chạy lại.
 - Bổ sung câu khi gặp tình huống thật chưa có trong bộ này.
+
+---
+
+## Bổ sung — Quyết định 1040/QĐ-BXD (Mẫu hợp đồng xây dựng)
+
+| Mã | Câu hỏi | Đáp án chuẩn (dẫn Điều/Khoản) | Trạng thái |
+|---|---|---|---|
+| **Q21** | Quyết định 1040/QĐ-BXD công bố những mẫu hợp đồng xây dựng nào, hiệu lực từ ngày nào và giá trị pháp lý sử dụng ra sao? | QĐ 1040/QĐ-BXD (ban hành 26/06/2026, hiệu lực từ **01/07/2026** theo Điều 2) công bố **7 mẫu hợp đồng xây dựng** tại Điều 1: (1) Phụ lục I: Tư vấn lập BCNCKT; (2) Phụ lục II: Tư vấn thiết kế; (3) Phụ lục III: Tư vấn quản lý dự án; (4) Phụ lục IV: Tư vấn giám sát thi công; (5) Phụ lục V: Tư vấn khảo sát; (6) Phụ lục VI: Thi công xây dựng; (7) Phụ lục VII: EPC. Theo Điều 3 và Mục 1 Hướng dẫn kèm theo, các cơ quan, tổ chức, cá nhân **tham khảo, sử dụng, vận dụng** để xác lập và quản lý hợp đồng xây dựng theo Điều 34 NĐ 210/2026/NĐ-CP. | Đạt |
+| **Q22** | Kết cấu chung của mỗi Mẫu hợp đồng xây dựng theo QĐ 1040/QĐ-BXD gồm mấy phần, và các hợp đồng EP, EC, PC hoặc hình thức giá khác xử lý thế nào? | Theo Mục 4.1 Hướng dẫn kèm QĐ 1040/QĐ-BXD, mỗi mẫu gồm **4 Phần chính**: Phần 1 *Thông tin giao dịch*; Phần 2 *Căn cứ giao kết hợp đồng*; Phần 3 *Điều kiện chung* (thành phần "cứng" cần có); Phần 4 *Điều kiện cụ thể* (thương thảo, quyết định nội dung cụ thể khi giao kết). Theo Mục 5.2 và 5.3, đối với hợp đồng tư vấn khác, hợp đồng **EP, EC, PC** hoặc áp dụng **hình thức giá hợp đồng khác**, các bên tham khảo, vận dụng các mẫu đã công bố để cập nhật, điều chỉnh, bổ sung cho phù hợp với điều kiện cụ thể của gói thầu và quy định pháp luật liên quan. | Đạt |
